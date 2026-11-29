@@ -9,6 +9,9 @@
     <link href="https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/x-icon" href="assets/images/app-icoon-512-blauw.png">
+    <script defer src="js/updates.js"></script>
+    <script defer src="js/menu.js"></script>
 </head>
 
 <body class="bg-gray-50">
@@ -30,13 +33,36 @@
                         <a href="index.html" aria-current="page"
                             class="block px-3 py-2 rounded-lg bg-blue-100 text-blue-800 font-semibold">Home</a>
                     </li>
-                    <li>
+                    <li class="group relative">
                         <a href="portfolio.html"
                             class="block px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100">Portfolio</a>
-                    </li>
-                    <li>
-                        <a href="project.html"
-                            class="block px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100">Project</a>
+                        <ul
+                            class="absolute left-0 top-full z-10 hidden w-40 rounded-lg border border-gray-300 bg-white p-2 shadow group-hover:block group-focus-within:block">
+                            <li>
+                                <a href="project-webwiz.html"
+                                    class="block px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100">WebWiz</a>
+                            </li>
+                            <li>
+                                <a href="project-2.html"
+                                    class="block px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100">Project 2</a>
+                            </li>
+                            <li>
+                                <a href="project-3.html"
+                                    class="block px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100">Project 3</a>
+                            </li>
+                            <li>
+                                <a href="project-4.html"
+                                    class="block px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100">Project 4</a>
+                            </li>
+                            <li>
+                                <a href="project-5.html"
+                                    class="block px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100">Project 5</a>
+                            </li>
+                            <li>
+                                <a href="project-6.html"
+                                    class="block px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100">Project 6</a>
+                            </li>
+                        </ul>
                     </li>
                     <li>
                         <a href="contact.html"
@@ -46,7 +72,7 @@
             </nav>
         </header>
         <div class="grid grid-cols-1 lg:grid-cols-4 gap-4">
-            <main class="border lg:col-span-3">
+            <main class="border border-gray-300 lg:col-span-3">
                 <section class="bg-[url(../assets/images/zenon-devidts-datacenter-gang.jpg)] bg-cover bg-center px-6 py-16">
                     <div class="max-w-md text-white p-6">
                         <h1 class="mb-2 text-xl font-bold">Zenon Devidts</h1>
@@ -73,43 +99,44 @@
                     </div>
                 </section>
                 <section>
-                    <h2 class="font-bold text-xl pl-3">projecten</h2>
-                    <p class="p-3"> Netwerken · Linux · Windows Server · Systeembeheer
-                        AutoCAD · BIM · Technische documentatie
-                        HTML · Tailwind CSS
-                    </p>
+                    <h2 class="font-bold text-xl pl-3">Overzicht projecten:</h2>
                     <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mx-auto p-3">
                         <article class="border border-gray-300 p-3 flex flex-col gap-2">
-                            <img class="aspect-video w-full object-cover" src="assets/images/netwerkkabels-rack-ongeordend.jpg"
-                                alt="Ongeordende netwerkkabels in een serverrack" width="1536" height="1024">
-                            <h3 class="font-bold">Project 1</h3>
-                            <p class="text-gray-600">Korte beschrijving van het project.</p>
-                            <a href="project.html">meer &rsaquo;</a>
+                            <img class="aspect-video w-full object-cover" src="assets/images/webwiz_1.jpg"
+                                alt="Rack layout van WebWiz: de voorkant en de achterkant van een netwerkrack van 32U"
+                                width="1187" height="618">
+                            <h3 class="font-bold">WebWiz</h3>
+                            <p class="text-gray-600">Een plan voor de netwerkbekabeling van een kantoorverdieping:
+                                bekabelingsplan, patchplan, rack layout en aankooplijst.</p>
+                            <a href="project-webwiz.html" class="text-blue-700 underline">Meer over WebWiz</a>
                         </article>
                         <article class="border border-gray-300 p-3 flex flex-col gap-2">
-                            <img class="aspect-video w-full object-cover" src="assets/images/netwerkkabels-rack-ongeordend.jpg"
-                                alt="Ongeordende netwerkkabels in een serverrack" width="1536" height="1024">
+                            <img class="aspect-video w-full object-cover" src="assets/images/placeholder.png"
+                                alt="Nog geen afbeelding voor dit project" width="1200" height="800">
                             <h3 class="font-bold">Project 2</h3>
-                            <p class="text-gray-600">Korte beschrijving van het project.</p>
-                            <a href="project.html">meer &rsaquo;</a>
+                            <p class="text-gray-600">De nieuwste projecten komen weldra online.</p>
+                            <a href="project-2.html" class="text-blue-700 underline">Meer over Project 2</a>
                         </article>
                         <article class="border border-gray-300 p-3 flex flex-col gap-2">
-                            <img class="aspect-video w-full object-cover" src="assets/images/netwerkkabels-rack-ongeordend.jpg"
-                                alt="Ongeordende netwerkkabels in een serverrack" width="1536" height="1024">
+                            <img class="aspect-video w-full object-cover" src="assets/images/placeholder.png"
+                                alt="Nog geen afbeelding voor dit project" width="1200" height="800">
                             <h3 class="font-bold">Project 3</h3>
-                            <p class="text-gray-600">Korte beschrijving van het project.</p>
-                            <a href="project.html">meer &rsaquo;</a>
+                            <p class="text-gray-600">De nieuwste projecten komen weldra online.</p>
+                            <a href="project-3.html" class="text-blue-700 underline">Meer over Project 3</a>
                         </article>
-
-
-
-
-
-
                     </div>
                 </section>
+                <section>
+                    <h2 class="font-bold text-xl pl-3">Hoe lang krijgt Debian nog updates?</h2>
+                    <p class="p-3">Een beheerder moet weten tot wanneer een besturingssysteem nog updates krijgt. Dit
+                        zijn de vier nieuwste versies van Debian.</p>
+                    <p id="melding" role="status" class="px-3 text-gray-700">Even geduld…</p>
+                    <div id="lijst" class="grid grid-cols-1 md:grid-cols-2 gap-4 p-3"></div>
+                    <p class="px-3 pb-3 text-sm text-gray-600">Bron: <a href="https://endoflife.date/debian"
+                            class="text-blue-700 underline">endoflife.date</a></p>
+                </section>
             </main>
-            <aside class="border p-3">
+            <aside class="border border-gray-300 p-3">
                 <section class="flex items-center gap-5 lg:flex-col">
                     <img class="rounded-full border border-gray-300 object-cover size-32"
                         src="assets/images/zenon-devidts-pasfoto.jpg" alt="Pasfoto van Zenon Devidts">
@@ -126,33 +153,40 @@
                 <span class="bg-blue-50 px-3 py-1 rounded-full text-blue-800">Netwerken</span>
                 <h2 class="m-3"> Lorem ipsum dolor sit.</h2>
                 <div class="flex gap-2">
-                    <a class="border inline-flex size-12 items-center justify-center font-bold" href="contact.html"><svg
+                    <a class="border border-gray-300 inline-flex size-12 items-center justify-center font-bold" href="contact.html"><svg
                             xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-4">
                             <path fill-rule="evenodd"
                                 d="M17.834 6.166a8.25 8.25 0 1 0 0 11.668.75.75 0 0 1 1.06 1.06c-3.807 3.808-9.98 3.808-13.788 0-3.808-3.807-3.808-9.98 0-13.788 3.807-3.808 9.98-3.808 13.788 0A9.722 9.722 0 0 1 21.75 12c0 .975-.296 1.887-.809 2.571-.514.685-1.28 1.179-2.191 1.179-.904 0-1.666-.487-2.18-1.164a5.25 5.25 0 1 1-.82-6.26V8.25a.75.75 0 0 1 1.5 0V12c0 .682.208 1.27.509 1.671.3.401.659.579.991.579.332 0 .69-.178.991-.579.3-.4.509-.99.509-1.671a8.222 8.222 0 0 0-2.416-5.834ZM15.75 12a3.75 3.75 0 1 0-7.5 0 3.75 3.75 0 0 0 7.5 0Z"
                                 clip-rule="evenodd" />
                         </svg></a>
-                    <a class="border inline-flex size-12 items-center justify-center font-bold"
+                    <a class="border border-gray-300 inline-flex size-12 items-center justify-center font-bold"
                         href="https://www.linkedin.com/in/zenon-devidts-a1744821a/">in</a>
                 </div>
             </aside>
         </div>
-        <footer class="border p-3">
+        <footer class="border border-gray-300 p-3">
             <p class="text-gray-700 mb-3"> &copy; 2026 Zenon Devidts</p>
             <p class="text-gray-700 mb-3">Systeem- en netwerkbeheerder in opleiding</p>
             <div class="flex gap-2">
-                <a class="border inline-flex size-12 items-center justify-center font-bold" href="contact.html"><svg
+                <a class="border border-gray-300 inline-flex size-12 items-center justify-center font-bold" href="contact.html"><svg
                         xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-4">
                         <path fill-rule="evenodd"
                             d="M17.834 6.166a8.25 8.25 0 1 0 0 11.668.75.75 0 0 1 1.06 1.06c-3.807 3.808-9.98 3.808-13.788 0-3.808-3.807-3.808-9.98 0-13.788 3.807-3.808 9.98-3.808 13.788 0A9.722 9.722 0 0 1 21.75 12c0 .975-.296 1.887-.809 2.571-.514.685-1.28 1.179-2.191 1.179-.904 0-1.666-.487-2.18-1.164a5.25 5.25 0 1 1-.82-6.26V8.25a.75.75 0 0 1 1.5 0V12c0 .682.208 1.27.509 1.671.3.401.659.579.991.579.332 0 .69-.178.991-.579.3-.4.509-.99.509-1.671a8.222 8.222 0 0 0-2.416-5.834ZM15.75 12a3.75 3.75 0 1 0-7.5 0 3.75 3.75 0 0 0 7.5 0Z"
                             clip-rule="evenodd" />
                     </svg>
                 </a>
-                <a class="border inline-flex size-12 items-center justify-center font-bold"
+                <a class="border border-gray-300 inline-flex size-12 items-center justify-center font-bold"
                     href="https://www.linkedin.com/in/zenon-devidts-a1744821a/">in</a>
             </div>
         </footer>
     </div>
+    <template id="sjabloon">
+        <article class="border border-gray-300 p-3 flex flex-col gap-2">
+            <h3 class="font-bold">Debian <span data-veld="naam"></span></h3>
+            <p class="text-sm text-gray-600">Laatste uitgave: <span data-veld="laatste"></span></p>
+            <p data-veld="ondersteuning"></p>
+        </article>
+    </template>
 </body>
 
 </html>

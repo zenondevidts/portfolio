@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html lang="nl-BE">
-<!-- npx @tailwindcss/cli -i css/input.css -o css/tailwind.css --minify -->
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,6 +8,13 @@
     <meta name="description" content="Stuur Zenon Devidts een bericht over een stage, een project of een vraag. Je vindt hier ook mijn e-mailadres en LinkedIn.">
     <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/x-icon" href="assets/images/app-icoon-512-blauw.png">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+    <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script defer src="js/contact-kaart.js"></script>
+    <script defer src="js/menu.js"></script>
 </head>
 
 <body class="bg-gray-50">
@@ -27,15 +33,39 @@
             <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
                 <ul class="flex flex-col md:flex-row md:gap-2">
                     <li>
-                        <a href="index.html" class="block px-3 py-2 rounded-lg">Home</a>
+                        <a href="index.html"
+                            class="block px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100">Home</a>
                     </li>
-                    <li>
+                    <li class="group relative">
                         <a href="portfolio.html"
                             class="block px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100">Portfolio</a>
-                    </li>
-                    <li>
-                        <a href="project.html"
-                            class="block px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100">Project</a>
+                        <ul
+                            class="absolute left-0 top-full z-10 hidden w-40 rounded-lg border border-gray-300 bg-white p-2 shadow group-hover:block group-focus-within:block">
+                            <li>
+                                <a href="project-webwiz.html"
+                                    class="block px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100">WebWiz</a>
+                            </li>
+                            <li>
+                                <a href="project-2.html"
+                                    class="block px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100">Project 2</a>
+                            </li>
+                            <li>
+                                <a href="project-3.html"
+                                    class="block px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100">Project 3</a>
+                            </li>
+                            <li>
+                                <a href="project-4.html"
+                                    class="block px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100">Project 4</a>
+                            </li>
+                            <li>
+                                <a href="project-5.html"
+                                    class="block px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100">Project 5</a>
+                            </li>
+                            <li>
+                                <a href="project-6.html"
+                                    class="block px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100">Project 6</a>
+                            </li>
+                        </ul>
                     </li>
                     <li>
                         <a href="contact.html" aria-current="page"
@@ -50,7 +80,7 @@
                 <form name="contact" method="POST" data-netlify="true" class="m-4 grid gap-4 md:grid-cols-2">
             <div>
                 <label for="naam" class="block font-medium">naam</label>
-                <input autocomplete="naam" type="text" id="naam" name="naam"
+                <input autocomplete="name" type="text" id="naam" name="naam"
                     class="mt-1 w-full rounded-lg border border-gray-400 bg-white px-3 py-2">
             </div>
             <div>
@@ -62,7 +92,7 @@
             <div class="md:col-span-2">
                 <label for="onderwerp" class="block font-medium">onderwerp <span class="text-red-700"
                         aria-hidden="true">*</span></label>
-                <input autocomplete="onderwerp" type="text" id="onderwerp" name="onderwerp" required
+                <input type="text" id="onderwerp" name="onderwerp" required
                     class="mt-1 w-full rounded-lg border border-gray-400 bg-white px-3 py-2">
             </div>
             <div class="md:col-span-2 ">
@@ -113,6 +143,8 @@
 
     <h2 class="mt-4 mb-2 text-lg font-bold">Opleiding</h2>
     <p class="text-gray-700">Ik volg het graduaat Systeem- en netwerkbeheer aan AP Hogeschool in Antwerpen.</p>
+    <h2 class="mt-4 mb-2 text-lg font-bold">Locatie</h2>
+    <div id="kaart" class="relative z-0 h-64 rounded-lg"></div>
 </aside>
         </div>
         <footer class="border border-gray-300 p-3">

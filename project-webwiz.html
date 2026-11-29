@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="nl-BE">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebWiz // Zenon Devidts - Student Systeem- en Netwerkbeheer</title>
+    <meta name="description" content="WebWiz is een plan voor de netwerkbekabeling van een kantoorverdieping met 116 aansluitpunten. Ik maakte de rack layout en de aankooplijst.">
+    <link href="https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/tailwind.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/x-icon" href="assets/images/app-icoon-512-blauw.png">
+    <script defer src="js/menu.js"></script>
+</head>
+
+<body class="bg-gray-50">
+    <div class="max-w-6xl mx-auto px-4 flex flex-col gap-4">
+        <header class="py-3 flex flex-wrap items-center justify-between border-b border-gray-200">
+            <a href="index.html"><img src="assets/images/app-icoon-512-blauw.png" width="50" alt="logo"></a>
+            <input type="checkbox" id="menu-knop" class="peer sr-only">
+            <label for="menu-knop"
+                class="cursor-pointer rounded-lg border border-gray-300 px-3 py-2 peer-focus-visible:outline-2 md:hidden"><svg
+                    xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                    stroke="currentColor" class="size-6">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                        d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+                </svg>
+            </label>
+            <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
+                <ul class="flex flex-col md:flex-row md:gap-2">
+                    <li>
+                        <a href="index.html"
+                            class="block px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100">Home</a>
+                    </li>
+                    <li class="group relative">
+                        <a href="portfolio.html"
+                            class="block px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100">Portfolio</a>
+                        <ul
+                            class="absolute left-0 top-full z-10 hidden w-40 rounded-lg border border-gray-300 bg-white p-2 shadow group-hover:block group-focus-within:block">
+                            <li>
+                                <a href="project-webwiz.html" aria-current="page"
+                                    class="block px-3 py-2 rounded-lg bg-blue-100 text-blue-800 font-semibold">WebWiz</a>
+                            </li>
+                            <li>
+                                <a href="project-2.html"
+                                    class="block px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100">Project 2</a>
+                            </li>
+                            <li>
+                                <a href="project-3.html"
+                                    class="block px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100">Project 3</a>
+                            </li>
+                            <li>
+                                <a href="project-4.html"
+                                    class="block px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100">Project 4</a>
+                            </li>
+                            <li>
+                                <a href="project-5.html"
+                                    class="block px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100">Project 5</a>
+                            </li>
+                            <li>
+                                <a href="project-6.html"
+                                    class="block px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100">Project 6</a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="contact.html"
+                            class="block px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100">Contact</a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+        <div class="grid grid-cols-1 lg:grid-cols-4 gap-4">
+            <main class="border border-gray-300 lg:col-span-3">
+                <h1 class="m-3 font-bold text-xl">WebWiz</h1>
+                <p class="m-3">WebWiz is een opdracht voor het vak Datacom &amp; Netwerken aan AP Hogeschool. We
+                    ontwierpen in duo de netwerkbekabeling voor één verdieping van een kantoor. Ik maakte de rack
+                    layout en de aankooplijst.</p>
+                <div class="p-3">
+                    <img alt="Rack layout van WebWiz: de voorkant en de achterkant van een netwerkrack van 32U, met een lijst van de toestellen en een legende"
+                        src="assets/images/webwiz_1.jpg" width="1187" height="618">
+                </div>
+                <h2 class="font-bold text-xl pl-3">Wat we opleverden</h2>
+                <ul class="ml-3 mt-1 mb-3 list-disc pl-6">
+                    <li>Een bekabelingsplan in Cisco Packet Tracer, op een grondplan van 45 x 26 m.</li>
+                    <li>Een patchplan: welke aansluiting bij welk patchpaneel en welke switchpoort hoort.</li>
+                    <li>Een rack layout: waar elk toestel in het rack staat.</li>
+                    <li>Een aankooplijst met al het materiaal en de prijzen.</li>
+                </ul>
+                <h2 class="font-bold text-xl pl-3">Het netwerk in cijfers</h2>
+                <ul class="ml-3 mt-1 mb-3 list-disc pl-6">
+                    <li>29 wall mounts met elk 4 poorten: samen 116 aansluitpunten.</li>
+                    <li>60 aansluitpunten in gebruik: 20 pc's, 4 laptops, 24 telefoons, 6 printers en 6 access
+                        points.</li>
+                    <li>56 aansluitpunten vrij (48%), klaar voor nieuwe medewerkers en extra toestellen.</li>
+                    <li>116 kabels in Cat6A, samen 3.392 m. Met 10% marge zijn dat 8 haspels van 500 m. De langste
+                        kabel is 48 m.</li>
+                    <li>1 rack van 32U met 6 switches, 5 patchpanelen en 1 router.</li>
+                </ul>
+                <h2 class="font-bold text-xl pl-3">De rack layout</h2>
+                <p class="px-3 pt-1 pb-3">Alle toestellen staan in één rack van 32U in de Main Wiring Closet, een
+                    technische ruimte met badgetoegang. Het bovenste toestel is de core switch. Daaronder staan vijf
+                    switches, elk met een patchpaneel vlak erboven en patchkabels van 0,5 m ertussen. De twee servers
+                    zijn het zwaarst en staan onderaan. Van de 32U zijn er 20 in gebruik. De 12 vrije plaatsen krijgen
+                    een blindpaneel, zodat er later nog patchpanelen en switches bij kunnen.</p>
+                <h2 class="font-bold text-xl pl-3">De aankooplijst</h2>
+                <p class="px-3 pt-1 pb-3">De aankooplijst telt 24 producten in vijf groepen: bekabeling en
+                    aansluitpunten, patchkabels, het rack, de actieve componenten en gereedschap. Bij elk product
+                    staan het merk, het artikelnummer, het aantal, de prijs en een link naar de datasheet en de
+                    winkel. Het totaal is € 16.895,06 zonder btw en € 20.443,02 met btw. De pc's, telefoons, printers
+                    en servers staan er niet op, want die zijn er al.</p>
+                <h2 class="font-bold text-xl pl-3">Waarom deze keuzes</h2>
+                <ul class="ml-3 mt-1 mb-3 list-disc pl-6">
+                    <li>Kabel in Cat6A: goed voor 10 Gbit/s over 100 m, dus ook voor snellere toestellen later.</li>
+                    <li>Switches met PoE (Cisco Catalyst C1300-24P-4X): de access points en de telefoons krijgen hun
+                        stroom via de netwerkkabel.</li>
+                    <li>Zes access points met wifi 6 (Cisco Business 150AX), verspreid over de verdieping.</li>
+                    <li>Het rack heeft een glazen deur met slot en staat in een ruimte met badgetoegang.</li>
+                </ul>
+                <a class="ml-3 mb-3 p-2 inline-block border border-gray-300" href="portfolio.html">&lsaquo; terug naar portfolio </a>
+            </main>
+            <aside class="border border-gray-300 p-3 flex flex-col gap-4">
+                <section class="border border-gray-300 p-3">
+                    <table class="w-full text-left text-gray-700">
+                        <caption class="text-left">
+                            <h2 class="font-bold text-xl text-black mb-2">Over dit project</h2>
+                        </caption>
+                        <tbody>
+                            <tr>
+                                <th class="font-normal w-20 py-1" scope="row">rol</th>
+                                <td>Rack layout en aankooplijst, in duo</td>
+                            </tr>
+                            <tr>
+                                <th class="font-normal py-1" scope="row">tools</th>
+                                <td>Excel en Cisco Packet Tracer</td>
+                            </tr>
+                            <tr>
+                                <th class="font-normal py-1" scope="row">datum</th>
+                                <td>November 2026</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </section>
+                <section>
+                    <h2 class="font-bold text-xl mb-2">Andere projecten</h2>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-4">
+                        <article class="flex items-start gap-4">
+                            <img class="size-24 object-cover" src="assets/images/placeholder.png"
+                                alt="Nog geen afbeelding voor dit project" width="1200" height="800">
+                            <div>
+                                <h3 class="font-bold"><a href="project-2.html"
+                                        class="text-blue-700 underline">Project 2</a></h3>
+                                <p class="text-gray-600">De nieuwste projecten komen weldra online.</p>
+                            </div>
+                        </article>
+                        <article class="flex items-start gap-4">
+                            <img class="size-24 object-cover" src="assets/images/placeholder.png"
+                                alt="Nog geen afbeelding voor dit project" width="1200" height="800">
+                            <div>
+                                <h3 class="font-bold"><a href="project-3.html"
+                                        class="text-blue-700 underline">Project 3</a></h3>
+                                <p class="text-gray-600">De nieuwste projecten komen weldra online.</p>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+            </aside>
+        </div>
+        <footer class="border border-gray-300 p-3">
+            <p class="text-gray-700 mb-3"> &copy; 2026 Zenon Devidts</p>
+            <p class="text-gray-700 mb-3">Systeem- en netwerkbeheerder in opleiding</p>
+            <div class="flex gap-2">
+                <a class="border border-gray-300 inline-flex size-12 items-center justify-center font-bold" href="contact.html"><svg xmlns="http://www.w3.org/2000/svg"
+                        fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-3">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M16.5 12a4.5 4.5 0 1 1-9 0 4.5 4.5 0 0 1 9 0Zm0 0c0 1.657 1.007 3 2.25 3S21 13.657 21 12a9 9 0 1 0-2.636 6.364M16.5 12V8.25" />
+                    </svg>
+                </a>
+                <a class="border border-gray-300 inline-flex size-12 items-center justify-center font-bold"
+                    href="https://www.linkedin.com/in/zenon-devidts-a1744821a/">in</a>
+            </div>
+        </footer>
+    </div>
+</body>
+
+</html>
