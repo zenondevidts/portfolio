@@ -17,16 +17,20 @@
     <meta name="theme-color" content="#1e3a8a" media="(prefers-color-scheme: dark)">
     <script defer src="js/portfolio.js"></script>
     <script defer src="js/menu.js"></script>
+    <script defer src="js/script.js"></script>
+    <script defer src="js/dark-mode.js"></script>
 </head>
 
-<body class="bg-gray-50">
+<body class="bg-gray-50 text-gray-900 dark:bg-gray-900 dark:text-gray-100">
     <div class="max-w-6xl mx-auto px-4 flex flex-col gap-4">
-        <header class="py-3 flex flex-wrap items-center justify-between border-b border-gray-200">
+        <header class="py-3 flex flex-wrap items-center justify-between border-b border-gray-200 dark:border-gray-700">
             <a href="index.html"><img src="assets/images/app-icoon-512-blauw.webp" width="50" height="50"
                     alt="logo"></a>
+            <button type="button" id="modus-knop"
+                class="rounded-lg bg-gray-200 px-3 py-1 text-sm text-gray-900 hover:bg-gray-300 dark:bg-gray-700 dark:text-gray-100 dark:hover:bg-gray-600">Donkere modus</button>
             <input type="checkbox" id="menu-knop" class="peer sr-only">
             <label for="menu-knop"
-                class="cursor-pointer rounded-lg border border-gray-300 px-3 py-2 peer-focus-visible:outline-2 md:hidden"><svg
+                class="cursor-pointer rounded-lg border border-gray-300 dark:border-gray-700 px-3 py-2 peer-focus-visible:outline-2 md:hidden"><svg
                     xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
                     stroke="currentColor" class="size-6">
                     <path stroke-linecap="round" stroke-linejoin="round"
@@ -36,64 +40,64 @@
             <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
                 <ul class="flex flex-col md:flex-row md:gap-2">
                     <li>
-                        <a href="index.html" class="block px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100">Home</a>
+                        <a href="index.html" class="block px-3 py-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800">Home</a>
                     </li>
                     <li class="group relative">
                         <a href="portfolio.html" aria-current="page"
-                            class="block px-3 py-2 rounded-lg bg-blue-100 text-blue-800 font-semibold">Portfolio</a>
+                            class="block px-3 py-2 rounded-lg bg-blue-100 dark:bg-blue-900 text-blue-800 dark:text-blue-100 font-semibold">Portfolio</a>
                         <ul
-                            class="absolute left-0 top-full z-10 hidden w-40 rounded-lg border border-gray-300 bg-white p-2 shadow group-hover:block group-focus-within:block">
+                            class="absolute left-0 top-full z-10 hidden w-40 rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-800 p-2 shadow group-hover:block group-focus-within:block">
                             <li>
                                 <a href="project-webwiz.html"
-                                    class="block px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100">WebWiz</a>
+                                    class="block px-3 py-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800">WebWiz</a>
                             </li>
                             <li>
                                 <a href="project-2.html"
-                                    class="block px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100">Project 2</a>
+                                    class="block px-3 py-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800">Project 2</a>
                             </li>
                             <li>
                                 <a href="project-3.html"
-                                    class="block px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100">Project 3</a>
+                                    class="block px-3 py-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800">Project 3</a>
                             </li>
                             <li>
                                 <a href="project-4.html"
-                                    class="block px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100">Project 4</a>
+                                    class="block px-3 py-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800">Project 4</a>
                             </li>
                             <li>
                                 <a href="project-5.html"
-                                    class="block px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100">Project 5</a>
+                                    class="block px-3 py-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800">Project 5</a>
                             </li>
                             <li>
                                 <a href="project-6.html"
-                                    class="block px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100">Project 6</a>
+                                    class="block px-3 py-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800">Project 6</a>
                             </li>
                         </ul>
                     </li>
                     <li>
                         <a href="contact.html"
-                            class="block px-3 py-2 rounded-lg text-gray-700 hover:bg-gray-100">Contact</a>
+                            class="block px-3 py-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800">Contact</a>
                     </li>
                 </ul>
             </nav>
         </header>
         <div class="grid grid-cols-1 lg:grid-cols-4 gap-4">
             <main class="lg:col-span-3">
-                <div class="p-2 border border-gray-300">
+                <div class="p-2 border border-gray-300 dark:border-gray-700">
                     <h1 class="font-bold text-xl">Mijn projecten</h1>
                     <p>Dit zijn mijn projecten rond netwerken, Linux en systeembeheer. Kies een project en lees hoe ik
                         het aanpakte.</p>
-                    <p id="melding" role="status" class="mt-4 text-gray-700">Projecten laden…</p>
+                    <p id="melding" role="status" class="mt-4 text-gray-700 dark:text-gray-300">Projecten laden…</p>
                     <div id="lijst" class="grid grid-cols-1 md:grid-cols-3 gap-4"></div>
                 </div>
             </main>
-            <aside class="border border-gray-300 p-3 flex flex-col gap-4">
+            <aside class="border border-gray-300 dark:border-gray-700 p-3 flex flex-col gap-4">
                 <section class="flex items-center gap-4">
-                    <img class="size-24 lg:size-16 shrink-0 rounded-full object-cover border border-gray-300"
+                    <img class="size-24 lg:size-16 shrink-0 rounded-full object-cover border border-gray-300 dark:border-gray-700"
                         src="assets/images/zenon-devidts-pasfoto.webp" alt="Pasfoto van Zenon Devidts" width="1122"
                         height="1402">
                     <div>
                         <h2 class="font-bold text-xl">Zenon Devidts</h2>
-                        <p class="text-sm text-gray-600">Systeem- en netwerkbeheerder in opleiding</p>
+                        <p class="text-sm text-gray-600 dark:text-gray-300">Systeem- en netwerkbeheerder in opleiding</p>
                     </div>
                 </section>
                 <section>
@@ -104,7 +108,7 @@
                 <section class="flex flex-col items-start gap-2">
                     <h2 class="font-bold text-xl">Contact</h2>
                     <div class="flex gap-2">
-                        <a class="border border-gray-300 inline-flex size-12 items-center justify-center font-bold hover:bg-gray-100"
+                        <a class="border border-gray-300 dark:border-gray-700 inline-flex size-12 items-center justify-center font-bold hover:bg-gray-100 dark:hover:bg-gray-800"
                             href="mailto:zenon.devidts@protonmail.com"><span class="flex" aria-hidden="true"><svg
                                     xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
                                     class="size-3">
@@ -113,38 +117,38 @@
                                         clip-rule="evenodd" />
                                 </svg>
                             </span><span class="sr-only">Stuur me een e-mail</span></a>
-                        <a class="border border-gray-300 inline-flex size-12 items-center justify-center font-bold hover:bg-gray-100"
+                        <a class="border border-gray-300 dark:border-gray-700 inline-flex size-12 items-center justify-center font-bold hover:bg-gray-100 dark:hover:bg-gray-800"
                             href="https://www.linkedin.com/in/zenon-devidts-a1744821a/"><span
                                 aria-hidden="true">in</span><span class="sr-only">LinkedIn-profiel van Zenon
                                 Devidts</span></a>
                     </div>
-                    <a class="border border-gray-300 inline-block px-4 py-2 hover:bg-gray-100"
+                    <a class="border border-gray-300 dark:border-gray-700 inline-block px-4 py-2 hover:bg-gray-100 dark:hover:bg-gray-800"
                         href="contact.html">contacteer mij</a>
                 </section>
             </aside>
         </div>
-        <footer class="border border-gray-300 p-3">
-            <p class="text-gray-700 mb-3">&copy; 2026 Zenon Devidts - Systeem- en netwerkbeheerder in opleiding</p>
+        <footer class="border border-gray-300 dark:border-gray-700 p-3">
+            <p class="text-gray-700 dark:text-gray-300 mb-3">&copy; <span data-jaar>2026</span> Zenon Devidts - Systeem- en netwerkbeheerder in opleiding</p>
             <div class="flex gap-2">
-                <a class="border border-gray-300 inline-flex size-12 items-center justify-center font-bold"
+                <a class="border border-gray-300 dark:border-gray-700 inline-flex size-12 items-center justify-center font-bold"
                     href="contact.html"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
                         stroke-width="1.5" stroke="currentColor" class="size-3">
                         <path stroke-linecap="round" stroke-linejoin="round"
                             d="M16.5 12a4.5 4.5 0 1 1-9 0 4.5 4.5 0 0 1 9 0Zm0 0c0 1.657 1.007 3 2.25 3S21 13.657 21 12a9 9 0 1 0-2.636 6.364M16.5 12V8.25" />
                     </svg>
                 </a>
-                <a class="border border-gray-300 inline-flex size-12 items-center justify-center font-bold"
+                <a class="border border-gray-300 dark:border-gray-700 inline-flex size-12 items-center justify-center font-bold"
                     href="https://www.linkedin.com/in/zenon-devidts-a1744821a/">in</a>
             </div>
         </footer>
     </div>
     <template id="sjabloon">
-        <article class="border border-gray-300 p-3 flex flex-col gap-2">
+        <article class="border border-gray-300 dark:border-gray-700 p-3 flex flex-col gap-2">
             <img data-veld="afbeelding" class="aspect-video w-full object-cover" src="assets/images/placeholder.webp"
                 alt="" height="150" width="150" loading="lazy">
             <h2 data-veld="titel" class="font-bold"></h2>
-            <p data-veld="samenvatting" class="text-gray-600"></p>
-            <a data-veld="link" href="#" class="text-blue-700 underline"></a>
+            <p data-veld="samenvatting" class="text-gray-600 dark:text-gray-300"></p>
+            <a data-veld="link" href="#" class="text-blue-700 dark:text-blue-300 underline"></a>
         </article>
     </template>
 </body>
