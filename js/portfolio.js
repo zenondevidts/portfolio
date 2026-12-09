@@ -11,7 +11,6 @@ fetch("json/projecten.json")
         }
     })
     .then(projecten => {
-        // toestand leeg: het bestand is er, maar de lijst is leeg
         if (projecten.length === 0) {
             melding.textContent = "Er zijn nog geen projecten. Kom later nog eens terug.";
             return;
@@ -37,7 +36,6 @@ fetch("json/projecten.json")
         }
     })
     .catch(fout => {
-        // toestand fout: een zin voor de bezoeker, de technische fout in de console
         melding.textContent = "De projecten konden niet worden geladen. Probeer het later opnieuw.";
         console.error("Fout bij het ophalen: " + fout);
     });
