@@ -18,26 +18,49 @@
     <meta property="og:type" content="website">
     <meta property="og:locale" content="nl_BE">
     <meta property="og:site_name" content="Zenon Devidts">
-    <meta property="og:title" content="Zenon Devidts - portfolio van een student systeem- en netwerkbeheer">
+    <meta property="og:title" content="WebWiz: netwerkbekabeling voor een kantoorverdieping">
     <meta property="og:description"
-        content="Ik studeer de netwerken waar alles op draait. Bekijk mijn projecten en ontdek wie ik ben.">
-    <meta property="og:url" content="https://zenon-devidts.netlify.app/contact.html">
-    <meta property="og:image" content="https://zenon-devidts.netlify.app/assets/images/webwiz_1.jpg">
-    <meta property="og:image:alt" content="Zenon Devidts, student systeem- en netwerkbeheer.">
+        content="WebWiz is een plan voor de netwerkbekabeling van een kantoorverdieping met 116 aansluitpunten. Ik maakte de rack layout en de aankooplijst.">
+    <meta property="og:url" content="https://zenon-devidts.netlify.app/project-webwiz.html">
+    <meta property="og:image" content="https://zenon-devidts.netlify.app/assets/images/delen-webwiz-1200x630.png">
+    <meta property="og:image:alt"
+        content="Deelkaartje met de tekst WebWiz, netwerkbekabeling voor een kantoor.">
     <meta name="twitter:card" content="summary_large_image">
     <script defer src="js/menu.js"></script>
     <script defer src="js/script.js"></script>
     <script defer src="js/dark-mode.js"></script>
     <link rel="canonical" href="https://zenon-devidts.netlify.app/project-webwiz.html">
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "CreativeWork",
+    "name": "WebWiz",
+    "description": "WebWiz is een plan voor de netwerkbekabeling van een kantoorverdieping met 116 aansluitpunten. Ik maakte de rack layout en de aankooplijst.",
+    "url": "https://zenon-devidts.netlify.app/project-webwiz.html",
+    "image": "https://zenon-devidts.netlify.app/assets/images/webwiz-rack-layout.webp",
+    "inLanguage": "nl-BE",
+    "author": {
+        "@type": "Person",
+        "name": "Zenon Devidts",
+        "url": "https://zenon-devidts.netlify.app/"
+    }
+}
+</script>
 </head>
 
 <body class="bg-gray-50 text-gray-900 dark:bg-gray-900 dark:text-gray-100">
+    <a href="#inhoud" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 
+focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-blue-800">
+        Ga naar de inhoud
+    </a>
     <div class="max-w-6xl mx-auto px-4 flex flex-col gap-4">
         <header class="py-3 flex flex-wrap items-center justify-between border-b border-gray-200 dark:border-gray-700">
-            <a href="index.html"><img src="assets/images/app-icoon-512-blauw.webp" width="50" height="50"
-                    alt="logo"></a>
+            <a href="index.html"
+                class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300"><img class="size-12"
+                    src="assets/images/app-icoon-512-blauw.webp" width="100" height="100"
+                    alt="logo van Zenon Devidts met link naar homepagina"></a>
             <button type="button" id="modus-knop"
-                class="rounded-lg bg-gray-200 px-3 py-1 text-sm text-gray-900 hover:bg-gray-300 dark:bg-gray-700 dark:text-gray-100 dark:hover:bg-gray-600">Donkere
+                class="rounded-lg bg-gray-200 px-3 py-1 text-sm text-gray-900 hover:bg-gray-300 dark:bg-gray-700 dark:text-gray-100 dark:hover:bg-gray-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Donkere
                 modus</button>
             <input type="checkbox" id="menu-knop" class="peer sr-only">
             <label for="menu-knop"
@@ -47,66 +70,105 @@
                     <path stroke-linecap="round" stroke-linejoin="round"
                         d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
                 </svg>
+                <span class="sr-only">Menu</span>
             </label>
             <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
                 <ul class="flex flex-col md:flex-row md:gap-2">
                     <li>
                         <a href="index.html"
-                            class="block px-3 py-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800">Home</a>
+                            class="block px-3 py-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Home</a>
                     </li>
                     <li class="group relative">
                         <a href="portfolio.html"
-                            class="block px-3 py-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800">Portfolio</a>
+                            class="block px-3 py-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Portfolio</a>
                         <ul
                             class="absolute left-0 top-full z-10 hidden w-40 rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-800 p-2 shadow group-hover:block group-focus-within:block">
                             <li>
                                 <a href="project-webwiz.html" aria-current="page"
-                                    class="block px-3 py-2 rounded-lg bg-blue-100 dark:bg-blue-900 text-blue-800 dark:text-blue-100 font-semibold">WebWiz</a>
+                                    class="block px-3 py-2 rounded-lg bg-blue-100 dark:bg-blue-900 text-blue-800 dark:text-blue-100 font-semibold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">WebWiz</a>
                             </li>
                             <li>
                                 <a href="project-2.html"
-                                    class="block px-3 py-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800">Project
+                                    class="block px-3 py-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Project
                                     2</a>
                             </li>
                             <li>
                                 <a href="project-3.html"
-                                    class="block px-3 py-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800">Project
+                                    class="block px-3 py-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Project
                                     3</a>
                             </li>
                             <li>
                                 <a href="project-4.html"
-                                    class="block px-3 py-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800">Project
+                                    class="block px-3 py-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Project
                                     4</a>
                             </li>
                             <li>
                                 <a href="project-5.html"
-                                    class="block px-3 py-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800">Project
+                                    class="block px-3 py-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Project
                                     5</a>
                             </li>
                             <li>
                                 <a href="project-6.html"
-                                    class="block px-3 py-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800">Project
+                                    class="block px-3 py-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Project
                                     6</a>
                             </li>
                         </ul>
                     </li>
                     <li>
                         <a href="contact.html"
-                            class="block px-3 py-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800">Contact</a>
+                            class="block px-3 py-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Contact</a>
                     </li>
                 </ul>
             </nav>
         </header>
         <div class="grid grid-cols-1 lg:grid-cols-4 gap-4">
-            <main class="border border-gray-300 dark:border-gray-700 lg:col-span-3">
+            <main id="inhoud" class="border border-gray-300 dark:border-gray-700 lg:col-span-3">
                 <h1 class="m-3 font-bold text-xl">WebWiz</h1>
                 <p class="m-3">WebWiz is een opdracht voor het vak Datacom &amp; Netwerken aan AP Hogeschool. We
                     ontwierpen in duo de netwerkbekabeling voor één verdieping van een kantoor. Ik maakte de rack
                     layout en de aankooplijst.</p>
-                <div class="p-3">
-                    <img alt="Rack layout van WebWiz: de voorkant en de achterkant van een netwerkrack van 32U, met een lijst van de toestellen en een legende"
-                        src="assets/images/webwiz_1.webp" width="1187" height="618">
-                </div>
+                <section class="p-3">
+                    <h2 class="font-bold text-xl">Gestructureerd bekabelen in beeld</h2>
+                    <div tabindex="0" role="region" aria-label="Afbeeldingen van WebWiz"
+                        class="slideshow mt-3 flex snap-x snap-mandatory overflow-x-auto scroll-smooth motion-reduce:scroll-auto focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">
+                        <figure id="dia-1" class="w-full shrink-0 snap-center">
+                            <img src="assets/images/webwiz-rack-layout.webp"
+                                alt="Rack layout van WebWiz: de voorkant en de achterkant van een netwerkrack van 32U, met een lijst van de toestellen en een legende"
+                                width="1187" height="618" class="aspect-video w-full object-cover">
+                            <figcaption class="p-3 text-sm text-gray-700 dark:text-gray-300">Alle toestellen staan in
+                                één rack van 32U in de Main Wiring Closet, een technische ruimte met badgetoegang.
+                            </figcaption>
+                        </figure>
+                        <figure id="dia-2" class="w-full shrink-0 snap-center">
+                            <img src="assets/images/aankooplijst.webp"
+                                alt="Aankooplijst van gestructureerd bekabelingsplan" width="1184" height="819"
+                                loading="lazy" class="aspect-video w-full object-cover">
+                            <figcaption class="p-3 text-sm text-gray-700 dark:text-gray-300">De aankooplijst telt 24
+                                producten in vijf groepen: bekabeling en aansluitpunten, patchkabels, het rack, de
+                                actieve componenten en gereedschap.
+                            </figcaption>
+                        </figure>
+                        <figure id="dia-3" class="w-full shrink-0 snap-center">
+                            <img src="assets/images/bekabelingsplan.webp"
+                                alt="Bekabelingsplan gevisualiseerd op grondplan" width="1026" height="620"
+                                loading="lazy" class="aspect-video w-full object-cover">
+                            <figcaption class="p-3 text-sm text-gray-700 dark:text-gray-300">Een bekabelingsplan in
+                                Cisco Packet Tracer, op een grondplan van 45 x 26 m.
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <nav aria-label="Kies een afbeelding" class="mt-3 flex justify-center gap-2">
+                        <a href="#dia-1"
+                            class="flex size-10 items-center justify-center rounded-full bg-gray-200 text-gray-900 hover:bg-gray-300 dark:bg-gray-700 dark:text-gray-100 dark:hover:bg-gray-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300"><span
+                                class="sr-only">Dia </span>1</a>
+                        <a href="#dia-2"
+                            class="flex size-10 items-center justify-center rounded-full bg-gray-200 text-gray-900 hover:bg-gray-300 dark:bg-gray-700 dark:text-gray-100 dark:hover:bg-gray-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300"><span
+                                class="sr-only">Dia </span>2</a>
+                        <a href="#dia-3"
+                            class="flex size-10 items-center justify-center rounded-full bg-gray-200 text-gray-900 hover:bg-gray-300 dark:bg-gray-700 dark:text-gray-100 dark:hover:bg-gray-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300"><span
+                                class="sr-only">Dia </span>3</a>
+                    </nav>
+                </section>
                 <h2 class="mt-6 font-bold text-xl pl-3">Wat we opleverden</h2>
                 <ul class="ml-3 mt-1 mb-3 list-disc pl-6">
                     <li>Een bekabelingsplan in Cisco Packet Tracer, op een grondplan van 45 x 26 m.</li>
@@ -144,7 +206,7 @@
                     <li>Zes access points met wifi 6 (Cisco Business 150AX), verspreid over de verdieping.</li>
                     <li>Het rack heeft een glazen deur met slot en staat in een ruimte met badgetoegang.</li>
                 </ul>
-                <a class="ml-3 mb-3 p-2 inline-block border border-gray-300 dark:border-gray-700"
+                <a class="ml-3 mb-3 p-2 inline-block border border-gray-300 dark:border-gray-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300"
                     href="portfolio.html">&lsaquo; terug naar
                     portfolio </a>
             </main>
@@ -154,6 +216,12 @@
                         <caption class="text-left">
                             <h2 class="font-bold text-xl text-black dark:text-gray-100 mb-2">Over dit project</h2>
                         </caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Kenmerk</th>
+                                <th scope="col">Waarde</th>
+                            </tr>
+                        </thead>
                         <tbody>
                             <tr>
                                 <th class="font-normal w-20 py-1" scope="row">rol</th>
@@ -178,7 +246,7 @@
                                 alt="Nog geen afbeelding voor dit project" width="1200" height="800" loading="lazy">
                             <div>
                                 <h3 class="font-bold"><a href="project-2.html"
-                                        class="text-blue-700 dark:text-blue-300 underline">Project
+                                        class="inline-block py-1 text-blue-700 dark:text-blue-300 underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Project
                                         2</a></h3>
                                 <p class="text-gray-600 dark:text-gray-300">De nieuwste projecten komen weldra online.
                                 </p>
@@ -189,7 +257,7 @@
                                 alt="Nog geen afbeelding voor dit project" width="1200" height="800" loading="lazy">
                             <div>
                                 <h3 class="font-bold"><a href="project-3.html"
-                                        class="text-blue-700 dark:text-blue-300 underline">Project
+                                        class="inline-block py-1 text-blue-700 dark:text-blue-300 underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Project
                                         3</a></h3>
                                 <p class="text-gray-600 dark:text-gray-300">De nieuwste projecten komen weldra online.
                                 </p>
@@ -199,11 +267,12 @@
                 </section>
             </aside>
         </div>
-        <footer class="border border-gray-300 dark:border-gray-700 p-3">
-            <p class="text-gray-700 dark:text-gray-300 mb-3">&copy; <span data-jaar>2026</span> Zenon Devidts - Systeem-
-                en netwerkbeheerder in opleiding</p>
+        <footer class="border border-gray-300 dark:border-gray-700 p-3 mb-3">
+            <p class="text-gray-700 dark:text-gray-300 mb-3"><small>&copy; <span data-jaar>2026</span> Zenon Devidts -
+                    Systeem-
+                    en netwerkbeheerder in opleiding</small></p>
             <div class="flex gap-2">
-                <a class="border border-gray-300 dark:border-gray-700 inline-flex size-12 items-center justify-center font-bold"
+                <a class="border border-gray-300 dark:border-gray-700 inline-flex size-12 items-center justify-center font-bold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300"
                     href="https://www.linkedin.com/in/zenon-devidts-a1744821a/"><span aria-hidden="true">in</span><span
                         class="sr-only">LinkedIn-profiel van Zenon Devidts</span></a>
             </div>

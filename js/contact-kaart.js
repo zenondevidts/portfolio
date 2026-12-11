@@ -1,4 +1,4 @@
-const kaart = L.map("kaart").setView([51.25175, 4.43126], 13);
+const kaart = L.map("kaart").setView([51.24184, 4.44157], 13);
 
 
 L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
@@ -15,6 +15,6 @@ const logo = L.icon({
 });
 
 
-L.marker([51.25175, 4.43126], { icon: logo, alt: "Merksem", title: "Merksem" })
+L.marker([51.24184, 4.44157], { icon: logo, alt: "Merksem", title: "Merksem" })
     .addTo(kaart)
-    .bindPopup("Merksem, omgeving Distelhoek");
+    .bindPopup("Merksem");

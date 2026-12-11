@@ -2,7 +2,7 @@
     {
         "titel": "WebWiz",
         "samenvatting": "Een plan voor de netwerkbekabeling van een kantoorverdieping: bekabelingsplan, patchplan, rack layout en aankooplijst.",
-        "afbeelding": "assets/images/webwiz_1.webp",
+        "afbeelding": "assets/images/webwiz-rack-layout.webp",
         "alt": "Rack layout van WebWiz: de voorkant en de achterkant van een netwerkrack van 32U",
         "link": "project-webwiz.html"
     },

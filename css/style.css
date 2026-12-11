@@ -2,6 +2,9 @@ body {
     font-family: "Lexend Deca", sans-serif;
 }
 
+.slideshow {
+  scrollbar-width: none;
+}
 
 
 
